@@ -115,7 +115,7 @@ if (valuationToggle) {
   const atBottom=()=>remaining()<=4;
   function blocked(target, touch=false) {
     return leaving || performance.now()<readyAt || !!document.querySelector('dialog[open]') ||
-      !!target?.closest?.('input,select,textarea,[contenteditable],dialog,.nav,.valuation-note,.top,.footer-language,.portfolio-controls,.valuation-wizard,[role="slider"]') ||
+      !!target?.closest?.('input,select,textarea,[contenteditable],dialog,.nav,.valuation-note,.top,.footer-language,.portfolio-controls,.valuation-wizard,.tools-grid,.faq-list,.premium-share,[role="slider"]') ||
       (touch && !!target?.closest?.('a,button,summary')) || !!window.getSelection()?.toString();
   }
   function remember(target,motion){

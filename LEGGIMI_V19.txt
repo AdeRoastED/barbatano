@@ -1,0 +1,6 @@
+BARBATANO V19 — Anteprima GitHub gratuita
+Estrarre lo ZIP e caricare il contenuto nella radice del repository esistente.
+V18: logo originale, due foto storiche, sei foto promozionali, menu fisso, bandiere, italiano/inglese e collegamenti al profilo Immobiliare.it mantenuti.
+V19: slideshow con indicatore temporale, zoom leggero, pausa al passaggio del mouse/focus, percorso di vendita, FAQ, simulatore mutuo a tasso fisso, somma delle spese di acquisto inserite dall’utente, condivisione del catalogo e download locale del riepilogo immobiliare.
+Il tasso di esempio non è un’offerta. Non sono calcolate imposte o tariffe. Il questionario non produce una stima e non invia dati. Nessun annuncio inventato, nessuna API a pagamento.
+Test: 12 pagine e riferimenti locali verificati. Chromium: rendering con risorse incorporate in memoria, cinque risoluzioni (320, 390, 768, 1280, 1440 px), nessuno scroll orizzontale; controlli slideshow, FAQ, simulatori e download questionario superati IT/EN. Sintassi JS verificata. Navigazione reale e gesti, condivisione nativa e autoplay su sito pubblicato ancora da testare: accesso browser a URL locali bloccato. Privacy ancora in bozza. Annunci automatici, gestionale, preferiti per singolo annuncio, WhatsApp (numero da confermare) e stima di mercato rinviati. Anteprima noindex; non destinata al lancio commerciale.
