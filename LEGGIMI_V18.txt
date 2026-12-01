@@ -1,0 +1,5 @@
+BARBATANO V18 — Anteprima GitHub Pages
+
+Caricare il contenuto dello ZIP nella radice del repository, sostituendo i file precedenti. Nessun servizio a pagamento.
+Logo originale ricavato dal PDF del grafico; logo-rotondo.png derivato. Foto promozionali provvisorie da approvare. La storia definitiva sarà fornita da Simo. Gli annunci aprono Immobiliare.it; nessun feed automatico. Il questionario genera solo un riepilogo locale, non una stima, e non invia dati. Il gestionale V17 resta separato.
+Verificati riferimenti locali e sintassi JavaScript; il browser di test ha bloccato la navigazione locale (ERR_BLOCKED_BY_ADMINISTRATOR). Verificare su laptop e cellulare dopo upload.
